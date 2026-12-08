@@ -2,7 +2,7 @@
 
 import pytest
 
-from chunking import chunk_text
+from examples.rag.chunking import chunk_text
 
 
 @pytest.mark.parametrize(
